@@ -1,120 +1,120 @@
 {
-  "updatedAt": "2026-11-23T12:59:07.827Z",
+  "updatedAt": "2026-12-01T23:27:40.061Z",
   "days": {
-    "2026-11-23": {
+    "2026-11-30": {
       "dayName": "Monday",
       "sessions": [
         {
           "time": "8:00 AM - 9:00 AM",
-          "title": "Complex Care Series: Neuromuscular Scoliosis",
-          "detail": "Jennifer Crotty RN, MA, CPNP · Francesca Graziano MSN, RN, FNP-BC · In person in the McIntosh Conference Room",
+          "title": "Wellness Committee: Breakfast Club",
+          "detail": "CHONY Wellness Committee · In person in the McIntosh Conference Room",
           "location": null,
           "hasVideo": true
         },
         {
           "time": "12:00 PM - 1:00 PM",
-          "title": "Intern Conference: Leadership/Professionalism 1.0",
-          "detail": "Lauren Sanlorenzo MD · In person in the McIntosh Conference Room",
+          "title": "Intern Conference: Resident-As-Teacher Part 3",
+          "detail": "Shoshana Friedman MD · In person in the McIntosh Conference Room",
           "location": null,
           "hasVideo": true
         },
         {
           "time": null,
-          "title": "Senior Conference: RAMP: Survey Design",
-          "detail": "Shoshana Friedman MD · Senior Conference Link · In person in the Residency Lounge",
+          "title": "Senior Conference: Cardiology Board Review",
+          "detail": "Francisca Chou MD · Senior Conference Link · In person in the Residency Lounge",
           "location": null,
           "hasVideo": false
         }
       ]
     },
-    "2026-11-24": {
+    "2026-12-01": {
       "dayName": "Tuesday",
       "sessions": [
         {
           "time": "8:00 AM - 9:00 AM",
-          "title": "Teach Senior Morning Report",
-          "detail": "Sara Lehman MD · In person in the McIntosh Conference Room",
+          "title": "Teach Senior Board Review: Ethics",
+          "detail": "Janice Delgado Diaz MD · In person in the McIntosh Conference Room",
           "location": null,
           "hasVideo": true
         },
         {
           "time": "12:00 PM - 1:00 PM",
-          "title": "Recruitment Lunch!",
-          "detail": "*Residents only* · In person in the Residency Lounge",
+          "title": "Recruitment Lunch",
+          "detail": "*Residents Only* · In person in the Resident Lounge",
           "location": null,
           "hasVideo": false
         },
         {
           "time": null,
-          "title": "Psychosocial Rounds: Red Team",
+          "title": "Psychosocial Rounds: Purple Team",
           "detail": null,
           "location": null,
           "hasVideo": false
         }
       ]
     },
-    "2026-11-25": {
+    "2026-12-02": {
       "dayName": "Wednesday",
       "sessions": [
         {
           "time": "8:00 AM - 9:00 AM",
-          "title": "Chief of Service",
-          "detail": "A Shot at Protection: Addressing Vaccine Uptake in Pediatric Solid Organ Transplant Candidates and Recipients · Sanya Thomas MD · Chief of Service Zoom Link · In person in the McIntosh Conference Room",
+          "title": "Chief Of Service",
+          "detail": "Beyond the Gut-Brain Axis: Biological and Social Determinants of Pediatric DGBI · Madeleine Fish MD · Chief of Service Zoom Link · In person in the McIntosh Conference Room",
           "location": null,
           "hasVideo": false
         },
         {
           "time": "12:00 PM - 1:00 PM",
-          "title": "Infectious Disease Conference Series: STIs",
-          "detail": "Jason Zucker MD · In person in the McIntosh Conference Room",
+          "title": "Recruitment Lunch",
+          "detail": "*Residents Only* · In person in the Resident Lounge",
           "location": null,
-          "hasVideo": true
+          "hasVideo": false
         }
       ]
     },
-    "2026-11-26": {
+    "2026-12-03": {
       "dayName": "Thursday",
       "sessions": [
         {
           "time": "8:00 AM - 9:00 AM",
-          "title": "Conference Cancelled for Thanksgiving Holiday",
-          "detail": null,
+          "title": "SAR Morning Report",
+          "detail": "Genefer Duran Uena MD · In person in the McIntosh Conference Room",
           "location": null,
-          "hasVideo": false
+          "hasVideo": true
         },
         {
           "time": "12:00 PM - 1:00 PM",
-          "title": "Conference Cancelled for Thanksgiving Holiday",
-          "detail": null,
+          "title": "Recruitment Lunch",
+          "detail": "*Residents Only* · In person in the Resident Lounge",
           "location": null,
           "hasVideo": false
         }
       ]
     },
-    "2026-11-27": {
+    "2026-12-04": {
       "dayName": "Friday",
       "sessions": [
         {
           "time": "8:00 AM - 9:00 AM",
-          "title": "Grand Rounds Cancelled for Thanksgiving Holiday",
-          "detail": null,
+          "title": "Grand Rounds",
+          "detail": "Immune Dysregulation · Joseph Hai Oved MD · Please join us in person in Tower 103 · Grand Rounds Zoom Webinar",
           "location": null,
           "hasVideo": false
         },
         {
           "time": "12:00 PM - 1:00 PM",
-          "title": "Conference Cancelled for Thanksgiving Holiday",
-          "detail": null,
+          "title": "Routine Residency-Wide Meeting",
+          "detail": "OMEDI · In person in the McIntosh Conference Room",
           "location": null,
-          "hasVideo": false
+          "hasVideo": true
         }
       ]
     }
   },
   "lunch": {
-    "Tuesday": "Tacos from Wahi",
+    "Tuesday": "Vodka pasta and chicken fingers from Wahi",
     "Wednesday": "Salad, pasta salad, grilled chicken, and sweet potatoes from Wahi",
-    "Thursday": "Salad, chicken pot pie, and veggie lasagna from Wahi",
+    "Thursday": "Tacos from Wahi",
     "Friday": "Pizza from Broadway Slice"
   }
 }
